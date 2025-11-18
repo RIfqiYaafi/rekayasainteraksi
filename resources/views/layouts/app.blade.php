@@ -8,7 +8,7 @@
 </head>
 <body>
     <header class="header">
-        <img src="{{ asset('images/logo.png') }}" alt="Logo Desa" class="logo">
+        <img src="{{ asset('image/logo.png') }}" alt="Logo Desa" class="logo">
         <h1>Desa Bomo - Kabupaten Banyuwangi</h1>
     </header>
 
